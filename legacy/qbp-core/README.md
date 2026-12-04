@@ -137,7 +137,7 @@ All errors carry a `.code` string and optional `.detail` dict.
 ## Development
 
 ```bash
-git clone https://github.com/belentani7/qbp-core.git
+git clone https://github.com/belentani7/qbp-core
 cd qbp-core
 pip install -e ".[dev]"
 pytest
