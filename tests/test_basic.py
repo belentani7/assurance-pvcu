@@ -45,10 +45,14 @@ class TestProtocolosRaiz(unittest.TestCase):
         for nombre in ("README.md", "LICENSE", ".gitignore"):
             self.assertTrue((ROOT / nombre).is_file(), f"falta {nombre} en la raíz")
 
-    def test_license_mit_belentani_2026(self):
+    def test_licenca_da_raiz_e_referencias(self):
         texto = (ROOT / "LICENSE").read_text(encoding="utf-8")
-        self.assertIn("MIT License", texto)
-        self.assertIn("Copyright (c) 2026 Belentani", texto)
+        self.assertTrue(texto.startswith("PROPRIETARY SOFTWARE LICENSE"))
+        self.assertIn("Copyright (c) 2026 Pedro Belentani.", texto)
+        self.assertIn("NO LICENSE IS GRANTED", texto)
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertIn("[LICENSE](LICENSE)", readme)
+        self.assertNotRegex(readme, r"(?m)^MIT[ .—]")
 
     def test_readme_con_secciones_obligatorias(self):
         texto = (ROOT / "README.md").read_text(encoding="utf-8")
