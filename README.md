@@ -92,7 +92,7 @@ assurance-pvcu/
 
 ## Licencia
 
-MIT — Copyright (c) 2026 Belentani (ver [`LICENSE`](LICENSE)). Cada bloque de `legacy/` conserva además su propia licencia original.
+A licença da raiz é proprietária. Consulte [LICENSE](LICENSE). Cada componente em `legacy/` preserva a licença de origem.
 
 <!-- repo-forge:readme:inicio -->
 ## Qué es
@@ -156,7 +156,7 @@ python scripts/doctor.py
 
 ## Licencia
 
-MIT. Ver [`LICENSE`](LICENSE).
+Licencia propietaria en la raíz. Ver [LICENSE](LICENSE).
 <!-- repo-forge:readme:fin -->
 <!-- repo-forge:readme:fin -->
 <!-- repo-forge:readme:fin -->
