@@ -1,0 +1,14 @@
+# Internal engineering files are retained in source control, not deployed to Pages.
+exclude:
+  - "AGENTS.md"
+  - "BIBLIA.md"
+  - "CAMBIOS.md"
+  - "CHANGELOG.md"
+  - "CODEOWNERS"
+  - "SECURITY_AUDIT_PROTOCOL.md"
+  - "Makefile"
+  - "Dockerfile"
+  - "compose.yaml"
+  - "ruff.toml"
+  - "legacy/*"
+  - "tests/*"
